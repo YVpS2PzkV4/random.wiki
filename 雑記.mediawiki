@@ -1,0 +1,15 @@
+
+== STM32G431の謎仕様 ==
+既知なのか知らないが、春ロボのときに変な仕様にハマったのでメモ(あとでかく)
+[https://community.st.com/t5/stm32-mcus-products/stm32g441-gpio-pb4-and-pb6-pullup-not-working/td-p/588489]
+[https://community.st.com/t5/stm32-mcus-products/how-can-uart-tx-impact-neighboring-gpio-pins/m-p/225630]
+[https://community.st.com/t5/stm32-mcus-products/fdcan-pb6-problem-with-low-state-under-reset-on-stm32g474/m-p/632606]
+[https://www.stmcu.jp/wp/wp-content/uploads/files/presentation-ja/STM32G4/STM32G4-System-General-purpose-IO-interface-(GPIO)-J-.pdf]
+[https://www.stmcu.jp/wp/wp-content/uploads/files/presentation-ja/STM32G4/35_STM32G4-Peripheral-USB-Type-C--Power-Delivery--(UCPD)-J-.pdf]
+[https://github.com/zephyrproject-rtos/zephyr/issues/33253]
+
+== 後で書くものリスト ==
+=== STのToFを複数使うときの話 ===
+=== Probabilistic Roboticsを読む ===
+=== ロボコンの安全文化 ===
+=== 推しCADの話 ===
